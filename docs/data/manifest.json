@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:15:20Z",
+  "generated_at": "2026-12-27T01:25:24Z",
   "symbols": {
     "EURUSD": {
       "name": "EURUSD",
@@ -25,9 +25,9 @@
       "name": "GBPUSD",
       "timeframes": {
         "1d": {
-          "bars": 2756,
+          "bars": 2757,
           "from": "2016-06-19T23:00:00Z",
-          "to": "2026-12-25T00:00:00Z"
+          "to": "2026-12-26T00:00:00Z"
         },
         "1h": {
           "bars": 20444,
